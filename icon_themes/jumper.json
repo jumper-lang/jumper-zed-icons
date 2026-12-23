@@ -1,0 +1,47 @@
+{
+  "$schema": "https://zed.dev/schema/icon_themes/v0.3.0.json",
+  "name": "Jumper Icons",
+  "author": "Padej_",
+  "themes": [
+    {
+      "name": "Jumper Icons Dark",
+      "appearance": "dark",
+      "file_suffixes": {
+        "jmp": "jumper",
+        "jmc": "jumper-config",
+        "jma": "jumper-policy"
+      },
+      "file_icons": {
+        "jumper": {
+          "path": "./icons/jmp.svg"
+        },
+        "jumper-config": {
+          "path": "./icons/jmc.svg"
+        },
+        "jumper-policy": {
+          "path": "./icons/jma.svg"
+        }
+      }
+    },
+    {
+      "name": "Jumper Icons Light",
+      "appearance": "light",
+      "file_suffixes": {
+        "jmp": "jumper",
+        "jmc": "jumper-config",
+        "jma": "jumper-policy"
+      },
+      "file_icons": {
+        "jumper": {
+          "path": "./icons/jmp.svg"
+        },
+        "jumper-config": {
+          "path": "./icons/jmc.svg"
+        },
+        "jumper-policy": {
+          "path": "./icons/jma.svg"
+        }
+      }
+    }
+  ]
+}
